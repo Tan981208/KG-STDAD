@@ -1,0 +1,1 @@
+"""KG-STDAD package."""
